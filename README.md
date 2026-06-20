@@ -38,14 +38,6 @@ venv\Scripts\activate   # Windows
 pip install -r requirements.txt
 ```
 
-Create a `.env` file in `backend/`:
-```env
-GEMINI_API_KEY=your_gemini_api_key
-GROQ_API_KEY=your_groq_api_key
-PINECONE_API_KEY=your_pinecone_api_key   # optional
-PINECONE_INDEX_NAME=monkbot
-PINECONE_NAMESPACE=gemini-rag
-```
 
 ### 3. Add your PDFs
 Place your PDF files in the `data/` directory at the project root.
@@ -93,13 +85,3 @@ hackthon/
 └── data/                    # Place your PDFs here
 ```
 
-## API Endpoints
-
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/api/health` | GET | Health check |
-| `/api/query` | POST | RAG query |
-| `/api/ingest` | POST | Trigger ingestion |
-| `/api/status` | GET | Ingestion status |
-| `/api/documents` | GET | List documents |
-| `/api/reset` | POST | Reset vector index |
