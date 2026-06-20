@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pypdf
+pdfplumber
+google-genai
+pinecone
+numpy
+groq
+reportlab
+pytesseract
+python-multipart
+faiss-cpu
+sentence-transformers
+langdetect
